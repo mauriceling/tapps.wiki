@@ -14,3 +14,7 @@
                    | SHOW ENVIRONMENT
                    | SHOW HISTORY SEMICOLON
                    | SHOW HISTORY
+                   | SHOW PLUGIN LIST SEMICOLON
+                   | SHOW PLUGIN LIST 
+                   | SHOW PLUGIN ID
+                   | SHOW PLUGIN ID SEMICOLON
