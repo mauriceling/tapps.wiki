@@ -1,5 +1,3 @@
-`   
-
     statement : set_statement
               | load_statement
               | show_statement
@@ -16,4 +14,3 @@
                    | SHOW ENVIRONMENT
                    | SHOW HISTORY SEMICOLON
                    | SHOW HISTORY
-`
