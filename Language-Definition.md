@@ -18,5 +18,7 @@
                    | SHOW HISTORY
                    | SHOW PLUGIN LIST SEMICOLON
                    | SHOW PLUGIN LIST 
-                   | SHOW PLUGIN ID
                    | SHOW PLUGIN ID SEMICOLON
+                   | SHOW PLUGIN ID 
+                   | SHOW SESSION SEMICOLON
+                   | SHOW SESSION
