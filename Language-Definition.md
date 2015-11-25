@@ -4,6 +4,8 @@
 
     set_statement : SET DISPLAYAST ID SEMICOLON
                   | SET DISPLAYAST ID
+                  | SET CWD FOLDER SEMICOLON
+                  | SET CWD FOLDER
 
     load_statement : LOAD CSV FILENAME AS ID SEMICOLON
                    | LOAD CSV FILENAME AS ID
