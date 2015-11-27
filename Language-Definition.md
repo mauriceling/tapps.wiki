@@ -1,6 +1,7 @@
     statement : set_statement
               | load_statement
               | show_statement
+              | shell_statement
 
     set_statement : SET DISPLAYAST ID SEMICOLON
                   | SET DISPLAYAST ID
@@ -28,6 +29,8 @@
                    | SHOW PLUGIN ID 
                    | SHOW SESSION SEMICOLON
                    | SHOW SESSION
+
+    shell_statement : PYTHONSHELL
 
     separators : DELIMITER | COMMA | COLON | SEMICOLON | RIGHTSLASH
                | BAR | DOT | PLUS | MINUS | TIMES
