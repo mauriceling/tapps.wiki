@@ -12,6 +12,8 @@
                   | SET SEPARATOR separators
                   | SET FILLIN NUMBER SEMICOLON
                   | SET FILLIN NUMBER
+                  | SET PARAMETER ID IN ID AS ID SEMICOLON
+                  | SET PARAMETER ID IN ID AS ID
 
     load_statement : LOAD CSV FILENAME AS ID SEMICOLON
                    | LOAD CSV FILENAME AS ID
