@@ -2,6 +2,7 @@
               | load_statement
               | show_statement
               | shell_statement
+              | new_statement
 
     set_statement : SET DISPLAYAST ID SEMICOLON
                   | SET DISPLAYAST ID
@@ -31,6 +32,9 @@
                    | SHOW SESSION
 
     shell_statement : PYTHONSHELL
+
+    new_statement : NEW ID PARAMETERS AS ID SEMICOLON
+                  | NEW ID PARAMETERS AS ID
 
     separators : DELIMITER | COMMA | COLON | SEMICOLON | RIGHTSLASH
                | BAR | DOT | PLUS | MINUS | TIMES
