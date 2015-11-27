@@ -3,6 +3,7 @@
               | show_statement
               | shell_statement
               | new_statement
+              | runplugin_statement
 
     set_statement : SET DISPLAYAST ID SEMICOLON
                   | SET DISPLAYAST ID
@@ -14,6 +15,8 @@
                   | SET FILLIN NUMBER
                   | SET PARAMETER ID IN ID AS ID SEMICOLON
                   | SET PARAMETER ID IN ID AS ID
+                  | SET PARAMETER DATAFRAME IN ID AS ID SEMICOLON
+                  | SET PARAMETER DATAFRAME IN ID AS ID
 
     load_statement : LOAD CSV FILENAME AS ID SEMICOLON
                    | LOAD CSV FILENAME AS ID
@@ -37,6 +40,13 @@
 
     new_statement : NEW ID PARAMETERS AS ID SEMICOLON
                   | NEW ID PARAMETERS AS ID
+                  | NEW ID DATAFRAME FROM ID plocation SEMICOLON
+                  | NEW ID DATAFRAME FROM ID plocation
+
+    runplugin_statement : RUNPLUGIN ID SEMICOLON
+                        | RUNPLUGIN ID
+
+    plocation : RESULTS | DATAFRAME
 
     separators : DELIMITER | COMMA | COLON | SEMICOLON | RIGHTSLASH
                | BAR | DOT | PLUS | MINUS | TIMES
