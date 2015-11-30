@@ -4,4 +4,14 @@ In 2012, I had the chance to teach a statistics course to graduate students in S
 
 * Costly and difficult to use, will be tools like SAS, which requires you to learn a command line language. This is not effective if you are really trying to do a few ANOVA tests.
 
-* Costly but easy to use, will be tools like JMP, Minitab, and SPSS. 
+* Costly but easy to use, will be tools like JMP, Minitab, and SPSS. The ease of use is by a click-and-drop graphical interface.
+
+* Cheap but difficult to use, will be tools like R, and programming language-based statistical packages, like Python/pandas or Python/SciPy. R is a very powerful tool with lots of packages but learning the language can be difficult while Python/pandas or Python/SciPy basically requires you to be a Python programmer in the process.
+
+* Cheap but easy to use... Sadly, I did not find any. 
+
+I had a discussion with some friends back then, and a possibility is to create a tool to front-end R. This idea will be to create various click-and-drop graphical interface to write out the corresponding R commands to be executed in back-end. However, I was not sufficiently versed in R to do this and this idea got shelved.
+
+On 5th November 2015, one of my friend, Trevor Yeo, asked me if I know of any good TA tools. I did not know any but this conversation triggered the idea of MAM within me. Since TA is essentially statistical analysis of time-series data, it can be folded into my incubated idea of a cheap and easy to use statistical tool. This got me thinking real hard and Trevor was tasked to seed a name for this new tool. He came up with "Technical Analysis Generation System (TAGS)" but I will like to have more statistical flavour in the name. Hence, I played around with TAGS to come up with TAAPPSS (Technical Analysis and Applied Statistics System) and dropped some repetitive letters to get "TAPPS".
+
+TAPPS was borned and I started its implementation on 11th November 2015.
