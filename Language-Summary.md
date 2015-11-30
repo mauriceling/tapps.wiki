@@ -1,4 +1,4 @@
-1. cast_statement
+1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement)
 1. delete_statement
 1. describe_statement
 1. load_statement
