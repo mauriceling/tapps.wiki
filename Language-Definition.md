@@ -1,13 +1,37 @@
-    statement : set_statement
-              | load_statement
-              | cast_statement
-              | show_statement
-              | describe_statement
-              | shell_statement
-              | new_statement
+The list of statements (root):
+    
+    statement : cast_statement
               | delete_statement
-              | select_statement
+              | describe_statement
+              | load_statement
+              | new_statement
               | runplugin_statement
+              | select_statement
+              | set_statement
+              | shell_statement
+              | show_statement 
+
+Individual statement definitions: 
+
+    cast_statement : CAST id_list IN ID AS datatype
+
+    delete_statement : DELETE DATAFRAME ID
+                     | DELETE PARAMETER ID
+
+    describe_statement : DESCRIBE ID
+
+    load_statement : LOAD CSV FILENAME AS ID
+                   | LOAD NOHEADER CSV FILENAME AS ID
+
+    new_statement : NEW ID PARAMETERS AS ID
+                  | NEW ID DATAFRAME FROM ID plocation
+
+    runplugin_statement : RUNPLUGIN ID SEMICOLON
+                        | RUNPLUGIN ID
+
+    select_statement : SELECT FROM ID AS ID
+                     | SELECT FROM ID AS ID WHERE binop value
+                     | SELECT FROM ID AS ID WHERE ID binop value
 
     set_statement : SET DISPLAYAST ID
                   | SET CWD FOLDER
@@ -16,10 +40,7 @@
                   | SET PARAMETER ID IN ID AS ID
                   | SET PARAMETER DATAFRAME IN ID AS ID
 
-    load_statement : LOAD CSV FILENAME AS ID
-                   | LOAD NOHEADER CSV FILENAME AS ID
-
-    cast_statement : CAST id_list IN ID AS datatype
+    shell_statement : PYTHONSHELL
 
     show_statement : SHOW ASTHISTORY
                    | SHOW ENVIRONMENT
@@ -29,23 +50,6 @@
                    | SHOW SESSION
                    | SHOW DATAFRAME
                    | SHOW PARAMETER
-
-    describe_statement : DESCRIBE ID
-
-    shell_statement : PYTHONSHELL
-
-    new_statement : NEW ID PARAMETERS AS ID
-                  | NEW ID DATAFRAME FROM ID plocation
-
-    delete_statement : DELETE DATAFRAME ID
-                     | DELETE PARAMETER ID
-
-    select_statement : SELECT FROM ID AS ID
-                     | SELECT FROM ID AS ID WHERE binop value
-                     | SELECT FROM ID AS ID WHERE ID binop value
-
-    runplugin_statement : RUNPLUGIN ID SEMICOLON
-                        | RUNPLUGIN ID
 
 The expansions / recursives:
 
