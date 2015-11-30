@@ -8,3 +8,10 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
 * [[How TAPPS Originated]]
 * TAPPS Data Manipulation Language
     * [[Language Definition]]
+
+## License
+TAPPS is licensed under [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE) for non-commercial or academic use only. Separate license must be obtained for commercial, non-academic, or for-profit use.
+
+## Authors
+* [[Maurice HT Ling]]
+* [[Clarence FG Castillo]]
