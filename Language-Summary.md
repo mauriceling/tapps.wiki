@@ -1,11 +1,21 @@
 1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement)
-1. delete_statement
-1. describe_statement
-1. load_statement
-1. new_statement
-1. runplugin_statement
-1. save_statement
-1. select_statement
-1. set_statement
-1. shell_statement
-1. show_statement 
+
+1. [delete_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Delete-Statement)
+
+1. [describe_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Describe-Statement)
+
+1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement)
+
+1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-New-Statement)
+
+1. [runplugin_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Run-Plugin-Statement)
+
+1. [save_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Save-Statement)
+
+1. [select_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Select-Statement)
+
+1. [set_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Set-Statement)
+
+1. [shell_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Shell-Statement)
+
+1. [show_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Show-Statement)
