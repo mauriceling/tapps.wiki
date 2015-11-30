@@ -6,6 +6,7 @@ The list of statements (root):
               | load_statement
               | new_statement
               | runplugin_statement
+              | save_statement
               | select_statement
               | set_statement
               | shell_statement
@@ -28,6 +29,8 @@ Individual statement definitions:
 
     runplugin_statement : RUNPLUGIN ID SEMICOLON
                         | RUNPLUGIN ID
+
+    save_statement : SAVE SESSION AS FILENAME
 
     select_statement : SELECT FROM ID AS ID
                      | SELECT FROM ID AS ID WHERE binop value
