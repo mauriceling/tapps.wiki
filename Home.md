@@ -14,4 +14,3 @@ TAPPS is licensed under [GNU General Public License version 3](https://github.co
 
 ## Authors
 * [[Maurice HT Ling]]
-* [[Clarence FG Castillo]]
