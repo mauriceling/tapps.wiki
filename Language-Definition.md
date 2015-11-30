@@ -23,6 +23,7 @@ Individual statement definitions:
 
     load_statement : LOAD CSV FILENAME AS ID
                    | LOAD NOHEADER CSV FILENAME AS ID
+                   | LOAD SESSION FROM FILENAME
 
     new_statement : NEW ID PARAMETERS AS ID
                   | NEW ID DATAFRAME FROM ID plocation
