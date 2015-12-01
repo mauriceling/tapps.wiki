@@ -13,6 +13,7 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
     * [[Language: Delete Statement]]
     * [[Language: Describe Statement]]
     * [[Language: Load Statement]]
+    * [[Language: Merge Statement]]
     * [[Language: New Statement]]
     * [[Language: Run Plugin Statement]]
     * [[Language: Save Statement]]
