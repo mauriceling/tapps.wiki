@@ -6,6 +6,7 @@ The list of statements (root):
               | load_statement
               | merge_statement
               | new_statement
+              | rename_statement
               | runplugin_statement
               | save_statement
               | select_statement
@@ -32,6 +33,9 @@ Individual statement definitions:
 
     new_statement : NEW ID PARAMETERS AS ID
                   | NEW ID DATAFRAME FROM ID plocation
+
+    rename_statement : RENAME SERIES IN ID FROM ID TO ID
+                     | RENAME LABELS IN ID FROM ID TO ID
 
     runplugin_statement : RUNPLUGIN ID SEMICOLON
                         | RUNPLUGIN ID
