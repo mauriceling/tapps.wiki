@@ -34,8 +34,8 @@ Individual statement definitions:
     new_statement : NEW ID PARAMETERS AS ID
                   | NEW ID DATAFRAME FROM ID plocation
 
-    rename_statement : RENAME SERIES IN ID FROM ID TO ID
-                     | RENAME LABELS IN ID FROM ID TO ID
+    rename_statement : RENAME SERIES IN ID FROM id_value TO id_value
+                     | RENAME LABELS IN ID FROM id_value TO id_value
 
     runplugin_statement : RUNPLUGIN ID SEMICOLON
                         | RUNPLUGIN ID
