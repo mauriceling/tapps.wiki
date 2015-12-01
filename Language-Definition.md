@@ -4,6 +4,7 @@ The list of statements (root):
               | delete_statement
               | describe_statement
               | load_statement
+              | merge_statement
               | new_statement
               | runplugin_statement
               | save_statement
@@ -24,6 +25,10 @@ Individual statement definitions:
     load_statement : LOAD CSV FILENAME AS ID
                    | LOAD NOHEADER CSV FILENAME AS ID
                    | LOAD SESSION FROM FILENAME
+
+    merge_statement : MERGE SERIES id_list FROM ID TO ID
+                    | MERGE LABELS FROM ID TO ID
+                    | MERGE REPLACE LABELS FROM ID TO ID
 
     new_statement : NEW ID PARAMETERS AS ID
                   | NEW ID DATAFRAME FROM ID plocation
