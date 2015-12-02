@@ -23,7 +23,7 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
     * [[Language: Set Statement]]
     * [[Language: Shell Statement]]
     * [[Language: Show Statement]]
-    * [[Examples]]
+    * [[Writing TAPPS Scripts]]
         * [[Example 01: Setting up environment and display loaded plugins]]
         * [[Example 02: Loading data and running a simple analysis via plugin]]
         * [[Example 03: Type casting and data extraction (selection)]] 
