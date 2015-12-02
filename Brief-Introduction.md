@@ -1,4 +1,4 @@
-**What is TAPPS?**
+### What is TAPPS? ###
 TAPPS is a platform for data manipulation and analysis. It started off with technical and statistical analyses in mind but does not end with it. 
 
 **Uses of TAPPS**
