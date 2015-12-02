@@ -1,4 +1,3 @@
-### What is TAPPS? ###
 TAPPS is a platform for data manipulation and analysis. You can think about it as a simplified version of R (if you are an R user), or an extensible version of Microsoft Excel. It started off with technical and statistical analyses in mind but does not end with it. 
 
 ### Uses of TAPPS ###
