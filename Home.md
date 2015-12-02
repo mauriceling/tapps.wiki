@@ -7,6 +7,7 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
 ## Contents
 * [[What is TAPPS?]]
 * [[How TAPPS Originated]]
+* [[TAPPS' Relationship with COPADS]]
 * TAPPS Data Manipulation Language
     * [[Tutorial]]
     * [[Language Summary]]
