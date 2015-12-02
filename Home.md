@@ -28,7 +28,9 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
         * [[Example 02: Loading data and running a simple analysis via plugin]]
         * [[Example 03: Type casting and data extraction (selection)]] 
         * [[Example 04: Data frame duplication and deletion]]
-        * [[Example 05: Saving and loading session]] 
+        * [[Example 05: Saving and loading session]]
+        * [[Example 06: Rename series and merge]]
+        * [[Example 07: Rename labels and merge]]
     * [[Language Definition]]
 * Writing TAPPS Plugin
 
