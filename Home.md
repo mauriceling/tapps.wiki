@@ -5,7 +5,7 @@ The main driving philosophy of TAPPS is to be a thin platform with a multi data 
 This makes TAPPS somewhat similar in the underlying philosophy of database management systems (DBMS) and SQL. DBMS are essential platform for multi data frames, which we termed as tables. SQL is a very simple language that is not meant to be a full programming language. In fact, for SQL, with the exception of data/tables creation (the data definition aspect), nearly all of its data manipulation aspect manifest as a SELECT statement.
 
 ## Contents
-* [[Brief Introduction]]
+* [[What is TAPPS?]]
 * [[How TAPPS Originated]]
 * TAPPS Data Manipulation Language
     * [[Tutorial]]
