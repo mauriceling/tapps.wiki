@@ -1,4 +1,4 @@
-**Download URL:** Native plugin
+**Download URL:** This plugin is already included in TAPPS base system
 
 **Category:** statistics
 
