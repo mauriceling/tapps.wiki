@@ -8,6 +8,15 @@
 
 List of summary statistics generated: (1) arithmetic mean, (2) count, (3) maximum value, (4) median, (5) minimum value, (6) standard deviation, (7) summation
 
+How to fill in parameters dictionary (p):
+Standard instructions:
+    p['analysis_name'] = <user given name of analysis in string>
+    p['narrative'] = <user given description of analysis, if any>
+    p['dataframe'] = <input dataframe object from session['MDF'].frames>
+Instructions specific to this plugin:
+    1. p['analytical_method'] takes in either 'by_series' (summarize by 
+    series) or 'by_labels' (summarize by labels).
+
 **Contact Details:** Maurice Ling <mauriceling@acm.org>
 
 **Licence:** General Public Licence version 3
