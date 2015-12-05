@@ -52,6 +52,7 @@ Individual statement definitions:
                   | SET FILLIN fillin_options
                   | SET PARAMETER ID IN ID AS ID
                   | SET PARAMETER DATAFRAME IN ID AS ID
+                  | SET RCWD ID
 
     shell_statement : PYTHONSHELL
 
