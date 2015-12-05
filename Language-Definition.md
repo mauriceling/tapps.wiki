@@ -53,6 +53,7 @@ Individual statement definitions:
                   | SET PARAMETER ID IN ID AS ID
                   | SET PARAMETER DATAFRAME IN ID AS ID
                   | SET RCWD ID
+                  | SET OCWD
 
     shell_statement : PYTHONSHELL
 
