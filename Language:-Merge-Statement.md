@@ -35,3 +35,9 @@ Example:
     # Append STI to LLabels
     # Essentially LLabels will have 1 row more than STI
     merge labels from STI to LLabels
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * mergeseries
+    * mergelabels1
+    * mergelabels2
