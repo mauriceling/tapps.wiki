@@ -8,7 +8,7 @@
 
 1. [merge_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Merge-Statement): Merge an object into another object, or a series/label name from one data frame into another data frame.
 
-1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement)
+1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement): Creating a new object.
 
 1. [rename_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Rename-Statement): Rename an object or a series/label name within a data frame.
 
