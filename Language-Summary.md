@@ -6,7 +6,7 @@
 
 1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement): Loading data from an external file.
 
-1. [merge_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Merge-Statement)
+1. [merge_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Merge-Statement): Merge an object into another object, or a series/label name from one data frame into another data frame.
 
 1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement)
 
