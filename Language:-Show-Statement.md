@@ -1,0 +1,17 @@
+**Syntax:** 
+
+1. **SHOW ASTHISTORY**:
+
+1. **SHOW ENVIRONMENT**:
+
+1. **SHOW HISTORY**:
+
+1. **SHOW PLUGIN LIST**:
+
+1. **SHOW PLUGIN ID**: 
+
+1. **SHOW SESSION**:
+
+1. **SHOW DATAFRAME**:
+
+1. **SHOW PARAMETER**:
