@@ -20,6 +20,6 @@
 
 1. [set_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Set-Statement)
 
-1. [shell_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Shell-Statement)
+1. [shell_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Shell-Statement): Launch a language-specific interpreter within TAPPS.
 
 1. [show_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Show-Statement)
