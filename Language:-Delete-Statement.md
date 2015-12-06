@@ -24,3 +24,8 @@ Example:
 
     # Delete testingA parameters set
     delete parameter testingA
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * deldataframe
+    * delparam
