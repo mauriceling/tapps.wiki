@@ -5,6 +5,7 @@ Delete / remove an object from the session. Current objects removable are:
 **Syntax:** 
 
 **DELETE DATAFRAME ID**
+
 **DELETE PARAMETER ID**
 
 where
@@ -18,3 +19,9 @@ Example:
 
     # Delete STI data frame
     delete dataframe STI
+
+    # Create a new parameter set from summarize plugin as testingA
+    new summarize parameter as testingA
+
+    # Delete testingA parameters set
+    delete parameter testingA
