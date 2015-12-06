@@ -29,3 +29,8 @@ Example (from https://github.com/mauriceling/tapps/blob/master/examples/example_
 
     # Create a new data frame called STI_summarize from the results of executing plugin using testingA
     new STI_summarize dataframe from testingA results
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * newparam
+    * newdataframe
