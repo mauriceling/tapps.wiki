@@ -1,4 +1,4 @@
-1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement)
+1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement): casting data values of one or more series in a data frame from one data type to another. For example, casting from string (characters) to floating point values. 
 
 1. [delete_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Delete-Statement)
 
