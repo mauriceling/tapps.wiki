@@ -10,9 +10,9 @@ Set options in environment or within plugin parameters set.
 
 1. **SET FILLIN fillin_options**: Set to a different filling in option/value, should filling in be necessary as every row in a data frame needs to be the same. By default, it is set to None.
 
-1. **SET PARAMETER ID IN ID AS ID**:
+1. **SET PARAMETER ID IN ID AS ID**: Set a parameter within a plugin parameter(s) set.
 
-1. **SET PARAMETER DATAFRAME IN ID AS ID**:
+1. **SET PARAMETER DATAFRAME IN ID AS ID**: Set the input data frame within a plugin parameter(s) set to a specific data frame.
 
 1. **SET RCWD ID**: Set current working directory to a path relative to the current working directory. Usually, it should be a sub-directory under the current working directory.
 
