@@ -21,3 +21,8 @@ Example:
 
     # Renaming '1/11/1988' label in STI from '1/11/1988' to 'dummydate'
     rename labels in STI from '1/11/1988' to dummydate
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * renameseries
+    * renamelabels
