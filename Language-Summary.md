@@ -1,8 +1,8 @@
 1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement): Casting data values of one or more series in a data frame from one data type to another. For example, casting from string (characters) to floating point values. 
 
-1. [delete_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Delete-Statement)
+1. [delete_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Delete-Statement): Delete / remove an object from the session.
 
-1. [describe_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Describe-Statement)
+1. [describe_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Describe-Statement): Describes (showing more information compared to show statement) an object.
 
 1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement)
 
