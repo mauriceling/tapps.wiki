@@ -6,6 +6,8 @@
 
 1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement): Loading data from an external file.
 
+1. [merge_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Merge-Statement)
+
 1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement)
 
 1. [rename_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Rename-Statement): Rename an object or a series/label name within a data frame.
