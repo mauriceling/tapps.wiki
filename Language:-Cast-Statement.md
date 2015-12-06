@@ -14,3 +14,17 @@ where
 * "nonalpha" will cast the series into float data type
 * "float" or "real" will cast the series into float data type 
 * "integer" will cast the series into integer data type
+
+Example (in https://github.com/mauriceling/tapps/blob/master/examples/example_03.py):
+
+    # Set relative current working directory and load a CSV file
+    set rcwd data
+    load csv STI_2015.csv as STI
+
+    # Cast "Open" series into float data type and perform non-equality operation
+    cast Open in STI as nonalpha
+    select from STI as STI_H where Open > 3000
+
+    # Cast all series into float data type and perform non-equality operation
+    cast all in STI as nonalpha
+    select from STI as STI_02 where Volume = 0
