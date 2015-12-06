@@ -16,3 +16,7 @@ Example:
 
     # Save the current session
     save session as example_session.txt
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * savesession
