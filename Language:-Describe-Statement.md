@@ -16,3 +16,7 @@ Example:
 
     # Describe STI
     describe STI
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * describe
