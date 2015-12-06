@@ -1,14 +1,14 @@
-1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement): Casting data values of one or more series in a data frame from one data type to another. For example, casting from string (characters) to floating point values. 
+1. [cast_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Cast-Statement): Cast data values of one or more series in a data frame from one data type to another. For example, casting from string (characters) to floating point values. 
 
 1. [delete_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Delete-Statement): Delete / remove an object from the session.
 
 1. [describe_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Describe-Statement): Describes (showing more information compared to show statement) an object.
 
-1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement): Loading data from an external file.
+1. [load_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Load-Statement): Load data from an external file.
 
 1. [merge_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Merge-Statement): Merge an object into another object, or a series/label name from one data frame into another data frame.
 
-1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement): Creating a new object.
+1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%New-Statement): Create a new object.
 
 1. [rename_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Rename-Statement): Rename an object or a series/label name within a data frame.
 
