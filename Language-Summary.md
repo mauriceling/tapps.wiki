@@ -18,7 +18,7 @@
 
 1. [select_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Select-Statement): Select data from a data frame based on criterion, make the selected data as a new data frame, and attach the newly formed data frame for use.
 
-1. [set_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Set-Statement)
+1. [set_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Set-Statement): Set options in environment or within plugin parameters set. 
 
 1. [shell_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Shell-Statement): Launch a language-specific interpreter within TAPPS.
 
