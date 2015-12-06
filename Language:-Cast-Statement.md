@@ -28,3 +28,7 @@ Example (in https://github.com/mauriceling/tapps/blob/master/examples/example_03
     # Cast all series into float data type and perform non-equality operation
     cast all in STI as nonalpha
     select from STI as STI_02 where Volume = 0
+
+### Advanced Topics ###
+1. Bytecodes used are:
+* cast
