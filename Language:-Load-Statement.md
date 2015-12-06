@@ -23,3 +23,9 @@ Example:
 
     # Load a previously saved session
     load session from example05.txt
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * loadcsv1
+    * loadcsv2
+    * loadsession
