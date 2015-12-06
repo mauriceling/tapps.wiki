@@ -24,3 +24,7 @@ Example (from https://github.com/mauriceling/tapps/blob/master/examples/example_
 
     # Execute plugin using testingA as input
     runplugin testingA
+
+### Advanced Topics ###
+1. Bytecodes generated are:
+    * runplugin
