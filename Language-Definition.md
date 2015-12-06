@@ -37,8 +37,7 @@ Individual statement definitions:
     rename_statement : RENAME SERIES IN ID FROM id_value TO id_value
                      | RENAME LABELS IN ID FROM id_value TO id_value
 
-    runplugin_statement : RUNPLUGIN ID SEMICOLON
-                        | RUNPLUGIN ID
+    runplugin_statement : RUNPLUGIN ID 
 
     save_statement : SAVE SESSION AS FILENAME
 
