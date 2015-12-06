@@ -8,9 +8,9 @@
 
 1. [new_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-New-Statement)
 
-1. [runplugin_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Run-Plugin-Statement)
+1. [runplugin_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Run-Plugin-Statement): Execute a plugin based on the plugin parameters set givens
 
-1. [save_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Save-Statement)
+1. [save_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Save-Statement): Save an object into an external file.
 
 1. [select_statement](https://github.com/mauriceling/tapps/wiki/Language%3A-Select-Statement)
 
