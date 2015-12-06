@@ -1,0 +1,18 @@
+Save an object into an external file. Current objects that can be saved:
+* the current session
+
+**Syntax:** 
+
+1. **SAVE SESSION AS FILENAME**
+
+where
+* FILENAME is the file name (just file name, not entire path) to be saved in. Note that the file will be written into the current working directory.
+
+Example:
+
+    # Set relative current working directory and load a CSV file
+    set rcwd data
+    load csv STI_2015.csv as STI
+
+    # Save the current session
+    save session as example_session.txt
