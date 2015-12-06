@@ -1,0 +1,20 @@
+Delete / remove an object from the session. Current objects removable are:
+* data frame
+* plugin parameters set
+
+**Syntax:** 
+
+**DELETE DATAFRAME ID**
+**DELETE PARAMETER ID**
+
+where
+* ID is the name of the data frame or plugin parameters set to delete
+
+Example:
+
+    # Set relative current working directory and load a CSV file
+    set rcwd data
+    load csv STI_2015.csv as STI
+
+    # Delete STI data frame
+    delete dataframe STI
