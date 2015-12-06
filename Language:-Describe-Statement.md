@@ -3,7 +3,7 @@ Describes (showing more information compared to show statement) an object. Curre
 
 **Syntax:** 
 
-1. **DESCRIBE ID AS datatype**
+1. **DESCRIBE ID**
 
 where
 * ID is the name/ID of the object
