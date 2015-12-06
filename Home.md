@@ -34,6 +34,7 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
         * [[Example 07: Rename labels and merge]]
     * [[Language Definition]]
 * [[List of Plugins]]
+    * [[List of Statistics Plugins]]
     * [[Plugin: Summarize]]
 * Writing TAPPS Plugin
 
