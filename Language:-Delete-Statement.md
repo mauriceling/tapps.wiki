@@ -4,9 +4,8 @@ Delete / remove an object from the session. Current objects removable are:
 
 **Syntax:** 
 
-**DELETE DATAFRAME ID**
-
-**DELETE PARAMETER ID**
+1. **DELETE DATAFRAME ID**
+1. **DELETE PARAMETER ID**
 
 where
 * ID is the name of the data frame or plugin parameters set to delete
