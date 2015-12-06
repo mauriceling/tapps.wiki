@@ -1,6 +1,6 @@
 **Syntax:** 
 
-1. **SSET DISPLAYAST ID**:
+1. **SET DISPLAYAST ID**:
 
 1. **SET CWD FOLDER**:
 
