@@ -1,4 +1,4 @@
-Delete / remove an object from the session. Current objects removable are:
+Delete / remove an object from the session. This is used to clean up "old" objects, to reduce cluttering of memory. Current objects removable are:
 * data frame
 * plugin parameters set
 
