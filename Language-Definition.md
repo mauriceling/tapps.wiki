@@ -31,7 +31,7 @@ Individual statement definitions:
                     | MERGE LABELS FROM ID TO ID
                     | MERGE REPLACE LABELS FROM ID TO ID
 
-    new_statement : NEW ID PARAMETERS AS ID
+    new_statement : NEW ID PARAMETER AS ID
                   | NEW ID DATAFRAME FROM ID plocation
 
     rename_statement : RENAME SERIES IN ID FROM id_value TO id_value
