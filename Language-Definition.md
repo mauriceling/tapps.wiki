@@ -40,6 +40,7 @@ Individual statement definitions:
     runplugin_statement : RUNPLUGIN ID 
 
     save_statement : SAVE SESSION AS FILENAME
+                   | SAVE DATAFRAME ID AS CSV FILENAME
 
     select_statement : SELECT FROM ID AS ID
                      | SELECT FROM ID AS ID WHERE binop value
