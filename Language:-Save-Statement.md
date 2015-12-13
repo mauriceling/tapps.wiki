@@ -4,12 +4,13 @@ Save an object into an external file. Current objects that can be saved:
 
 **Syntax:** 
 
-1. **SAVE SESSION AS FILENAME**
+1. **SAVE SESSION AS FILENAME**: Saves current session into a file.
 
-1. **SAVE DATAFRAME ID AS CSV FILENAME**
+1. **SAVE DATAFRAME ID AS CSV FILENAME**: Saves a data frame into a CSV file.
 
 where
 * FILENAME is the file name (just file name, not entire path) to be saved in. Note that the file will be written into the current working directory.
+* ID is the name of the object.
 
 Example:
 
@@ -22,4 +23,5 @@ Example:
 
 ### Advanced Topics ###
 1. Bytecodes generated are:
+    * savecsv
     * savesession
