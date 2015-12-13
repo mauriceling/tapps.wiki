@@ -18,6 +18,9 @@ Example:
     set rcwd data
     load csv STI_2015.csv as STI
 
+    # Save STI as CSV file
+    save dataframe STI as csv STI_duplicate.csv
+
     # Save the current session
     save session as example_session.txt
 
