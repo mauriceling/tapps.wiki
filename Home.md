@@ -36,7 +36,8 @@ This makes TAPPS somewhat similar in the underlying philosophy of database manag
 * [[List of Plugins]]
     * [[List of Statistics Plugins]]
     * [[Plugin: Summarize]]
-* Writing TAPPS Plugin
+* [[Writing TAPPS Plugin]]
+* [TAPPS Publications]]
 
 ## License
 TAPPS is licensed under [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE) for non-commercial or academic use only. Separate license must be obtained for commercial, non-academic, or for-profit use.
