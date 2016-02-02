@@ -1,0 +1,2 @@
+
+> Chew, JS, Ling, MHT. 2016. TAPPS Release 1: Plugin-Extensible Platform for Technical Analysis and Applied Statistics. Advances in Computer Science: an international journal 5(1): 132-141. [[Abstract](http://www.acsij.org/acsij/article/view/440)] [[PDF](http://www.acsij.org/acsij/article/view/440/367)]
