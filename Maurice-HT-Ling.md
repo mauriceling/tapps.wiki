@@ -1,9 +1,8 @@
-Maurice HT Ling has been programming in Python since 2003. Having completed his Ph.D. in Bioinformatics and B.Sc (Hons) in Molecular and Cell Biology from The University of Melbourne, he is currently a Research Fellow in Nanyang Technological University, Singapore, and an Honorary Fellow in The University of Melbourne, Australia. 
+Maurice HT Ling obtained his BSc(Hons) in Molecular and Cell Biology from The University of Melbourne, Australia, in 2004; and BSc in Computing from the University of Portsmouth, United Kingdom, in 2007; before obtaining his Ph.D. in Bioinformatics from The University of Melbourne, Australia; in 2009. 
 
-Maurice is the Chief Editor for Computational and Mathematical Biology, and Co-Editor for The Python Papers. 
+He is a bioinformatician who is currently working on looking at evolutionary biology and various aspects of life. His main techniques are through experimental evolution and simulations, such as artificial life simulation, to access evolutionary perspectives; and using existing published data. He has developed computational algorithms as part of this research. He has a diversity of other interests, including professional and social aspects of science and education; and studies this area using autoethnographical and autobiographical methods.
 
-Recently, Maurice co-founded the first synthetic biology startup in Singapore, AdvanceSyn Pte. Ltd., as Director and Chief Technology Officer. He is also the Principal Partner of Colossus Technologies LLP, Singapore. 
+He co-founded Python User Group (Singapore), and is instrumental in inaugurating PyCon Asia-Pacific as one of the 3 major Python conferences worldwide, together with PyCon US and EuroPython. On the commercial side, he co-founded the first synthetic biology startup in Singapore, AdvanceSyn Pte. Ltd., as Director (Technology); as well as the Principal Partner of Colossus Technologies LLP, Singapore. In his free time, he likes to read, enjoy a cup of coffee, writing his personal journal, or philosophizing on various aspects of life.
 
-His research interests lies in life – biological life, and artificial life and artificial intelligence – using computer science and statistics as tools to understand life and its numerous aspects. In his free time, Maurice likes to read, enjoy a cup of coffee, writing his personal journal, or philosophizing on various aspects of life. 
+Maurice's portfolio can be accessed at [https://mauriceling.github.io](https://mauriceling.github.io).
 
-His website and Linkedin profile are [http://maurice.vodien.com](http://maurice.vodien.com) and [http://www.linkedin.com/in/mauriceling](http://www.linkedin.com/in/mauriceling) respectively.
